@@ -3,7 +3,7 @@ Custom Filters
 
 All versions of *Preview HTML* since [1.3] can generate HTML from other file types using *custom filters*.
 
-The format of a *filter defintion* is ilustrated [here][filters.sample.ini].
+The format of a *filter definition* is illustrated [here][filters.sample.ini].
 
 A sample configuration can also be found in the plugin's installation folder:
 
@@ -24,26 +24,26 @@ _(32-bit)_
 > The generator program must:
 >
 > 1. be usable from a command line such as the Command Prompt or PowerShell;
-> 2. print an HTML string to *standard output* &#x2014; your filter definiton
+> 2. print an HTML string to *standard output* &#x2014; your filter definition
 >    should *not* redirect output to a file on disk
 
-Save your filter defintions in the plugin's configuration folder with the file name `Filters.ini`.
+Save your filter definitions in the plugin's configuration folder with the file name `Filters.ini`.
 
 Locating `Filters.ini`
 ----------------------
 
 * Install the plugin and (re)start Notepad++
 
-* From the toolbar menu, select `Plugins > Preview HTML > Edit filter defintions`
+* From the toolbar menu, select `Plugins > Preview HTML > Edit filter definitions`
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/rdipardo/npp_preview/img/menu.png">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/rdipardo/npp_preview/img/dark/menu.png">
-  <img alt="Editing filter definitons" src="https://raw.githubusercontent.com/wiki/rdipardo/npp_preview/img/menu.png">
+  <img alt="Editing filter definitions" src="https://raw.githubusercontent.com/wiki/rdipardo/npp_preview/img/menu.png">
 </picture><br><br>
 
 > [!Note]
-> Changes to `Filters.ini` are applied immeditately &#x2014; there is no need to restart the application.
+> Changes to `Filters.ini` are applied immediately &#x2014; there is no need to restart the application.
 
 Example
 -------
