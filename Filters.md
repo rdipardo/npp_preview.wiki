@@ -1,5 +1,3 @@
-Custom Filters
-==============
 
 All versions of *Preview HTML* since [1.3] can generate HTML from other file types using *custom filters*.
 
