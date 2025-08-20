@@ -1,3 +1,3 @@
 
-* Previewing MarkDown, *etc.* using [custom filters](https://github.com/rdipardo/npp_preview/wiki/Filters)
+* Previewing Markdown, *etc.* using [custom filters](https://github.com/rdipardo/npp_preview/wiki/Filters)
 
