@@ -25,12 +25,10 @@ These options are available in *Preview HTML* version [1.4.3] and later.
 | :---       | :---       | :---    | :---        |
 | Style      | Disable    | 0       | Turn off automatic style sheet loading, including the built-in default CSS files; this overrides any other settings |
 |            | Extension  | `*`     | Comma-separated list of file extensions; only matching files will be styled; use `*` to match all files |
-|            | Filename   | `style.css` (in light mode), or `style-dark.css` (dark mode) | A CSS file name, relative to the plugin's [assets folder](#user-content-assets) |
+|            | Filename   | `style.css` (in light mode), or `style-dark.css` (dark mode) | A CSS file name, relative to the plugin's assets folder (see [example](#example)) |
 | JavaScript | Disable    | 0       | Turn off automatic script loading; this overrides any other settings |
 |            | Extension  | `*`     | Comma-separated list of file extensions; scripts will be loaded only in matching files; use `*` to match all files |
-|            | Filename   | `""`    | A JS file name, relative to the plugin's [assets folder](#user-content-assets) |
-
-<div id="assets"></div>
+|            | Filename   | `""`    | A JS file name, relative to the plugin's assets folder (see [example](#example)) |
 
 > [!Important]
 > All user-defined style sheets and scripts are loaded from a single folder:
