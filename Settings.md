@@ -4,9 +4,6 @@
 Options for WebView2 (Microsoft Edge)
 =====================================
 
-`[Style]`, `[JavaScript]`, `[Scroll]`
--------------------------------------
-
 > [!Note]
 > * Since *Preview HTML* version [1.4.4], these options are applied *only* when the WebView2 preview panel is enabled.
 >   To enable WebView2, the following are equivalent:
@@ -19,6 +16,11 @@ Options for WebView2 (Microsoft Edge)
 > ; [Emulation]
 > ```
 >
+
+`[Style]`, `[JavaScript]`, `[Scroll]`
+-------------------------------------
+
+> [!Note]
 > * Automatic styles are *never* loaded if the generated HTML contains linked CSS or a `<style>` block
 >
 > * For HTML with no style, a default CSS file will be loaded even if a `Style` configuration is missing or empty.
@@ -74,6 +76,53 @@ Filename=search.js   ; must be saved as %AppData%\Notepad++\plugins\Config\Previ
 [Scroll]
 Sticky=0             ; do not preserve scroll position
 ```
+
+`[MathJax]`, `[Katex]`, `[JQuery]`
+-----------------------------------
+
+*Requires Preview HTML [1.4.6] or later.*
+
+> [!Important]
+> To enable any of these options, the `Version` field __*must be set*__ to a [semantic version] string, e.g.,
+>
+> ```ini
+> ; ❌
+> [MathJax]
+>
+>
+> ; ✅
+> [MathJax]
+> Version=4
+> ; Version=4.1
+> ; Version=4.1.3
+> ```
+
+| Section    | Options    | Required | Description |
+| :---       | :---       | :---     | :---        |
+| MathJax    | Version    | ☑       | The MathJax library version to use |
+|            | Components |          | Comma-separated list of [MathJax components] to include. Defaults to `tex-svg` |
+| Katex      | Version    | ☑       | The KaTeX library version to use |
+|            | AutoRender |          | Whether or not to include KaTeX's [auto-render extension]. Defaults to `1` ("yes") |
+| JQuery     | Version    | ☑       | The jQuery library version to use |
+
+### Example
+
+```ini
+[MathJax]
+Version=4
+Components=tex-mml-chtml,input/tex-base,input/mml,ui/menu
+
+[Katex]
+Version=0.17
+AutoRender=0
+
+[JQuery]
+Version=3.7.1
+```
+
+[auto-render extension]: https://katex.org/docs/autorender.html
+[MathJax components]: https://docs.mathjax.org/en/latest/web/start.html#mathjax-components
+[semantic version]: https://semver.org
 
 Global Options
 ==============
@@ -135,3 +184,4 @@ To make sure you are editing the correct file, do the following:
 [1.4.2]: https://github.com/rdipardo/npp_preview/blob/master/ReleaseNotes.txt#v1420-2025-10-26
 [1.4.3]: https://github.com/rdipardo/npp_preview/blob/master/ReleaseNotes.txt#v1430-2025-12-18
 [1.4.4]: https://github.com/rdipardo/npp_preview/blob/master/ReleaseNotes.txt#v1440-2026-03-26
+[1.4.6]: https://github.com/rdipardo/npp_preview/blob/v1.4.6.0/ReleaseNotes.txt
