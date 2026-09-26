@@ -149,7 +149,7 @@ Version=3.7.1
 | Extensions | Markdown | 1 | (Dis/En)able live previews of Markdown files |
 |            | Wireloom | 1 | (Dis/En)able live previews of UI wireframes in standalone [wireloom] files (with the `*.wireloom` extension) |
 
-[custom filter]: https://github.com/rdipardo/npp_preview/wiki/Filters#preview-html-1-4-7-or-later
+[custom filter]: https://github.com/rdipardo/npp_preview/wiki/Filters#usage-notes-for-preview-html-v147-and-later
 [wireloom]: https://github.com/StardockCorp/Wireloom#readme
 
 Global Options
