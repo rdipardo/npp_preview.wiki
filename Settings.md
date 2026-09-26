@@ -124,6 +124,34 @@ Version=3.7.1
 [MathJax components]: https://docs.mathjax.org/en/latest/web/start.html#mathjax-components
 [semantic version]: https://semver.org
 
+`[Extensions]`
+--------------
+
+*Requires Preview HTML [1.4.7] or later.*
+
+> [!Important]
+> For backward compatibility, setting a [custom filter] for Markdown files will *override* the
+> `Extensions.Markdown` option. Otherwise, all options are active even if the `Extensions`
+> configuration is missing or empty; i.e., the following are equivalent:
+>
+> ```ini
+> [Extensions]
+> Markdown=1
+> Wireloom=1
+>
+> ; or simply:
+> ; [Extensions]
+> ```
+>
+
+| Section    | Options  | Default | Description |
+|:---        |:---      |:---     |:---         |
+| Extensions | Markdown | 1 | (Dis/En)able live previews of Markdown files |
+|            | Wireloom | 1 | (Dis/En)able live previews of UI wireframes in standalone [wireloom] files (with the `*.wireloom` extension) |
+
+[custom filter]: https://github.com/rdipardo/npp_preview/wiki/Filters#preview-html-1-4-7-or-later
+[wireloom]: https://github.com/StardockCorp/Wireloom#readme
+
 Global Options
 ==============
 
@@ -185,3 +213,4 @@ To make sure you are editing the correct file, do the following:
 [1.4.3]: https://github.com/rdipardo/npp_preview/blob/master/ReleaseNotes.txt#v1430-2025-12-18
 [1.4.4]: https://github.com/rdipardo/npp_preview/blob/master/ReleaseNotes.txt#v1440-2026-03-26
 [1.4.6]: https://github.com/rdipardo/npp_preview/blob/v1.4.6.0/ReleaseNotes.txt
+[1.4.7]: https://github.com/rdipardo/npp_preview/blob/v1.4.7.0/ReleaseNotes.txt

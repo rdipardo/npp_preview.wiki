@@ -45,6 +45,24 @@ Command=pandoc -t html -f gfm "%1"
 > Command="C:\Notepad++\tools\comrak\comrak.exe" "%1"
 > ```
 
+### Usage notes for *Preview HTML* [v1.4.7] and later
+
+With the [`Extensions.Markdown`][ext-md] option &#x2014; enabled by default &#x2014; you can preview Markdown files without a filter.
+Any Markdown filter you create yourself will *override* the default option. To prevent this, your filter's file extension list *should not* include any of the following:
+
+  - `*.md`
+  - `*.mkd`
+  - `*.mkdn`
+  - `*.mdwn`
+  - `*.mdown`
+  - `*.mdoc`
+  - `*.mdtext`
+  - `*.mdtxt`
+  - `*.markdown`
+
+[ext-md]: https://github.com/rdipardo/npp_preview/wiki/Settings#extensions
+[v1.4.7]: https://github.com/rdipardo/npp_preview/blob/v1.4.7.0/ReleaseNotes.txt
+
 Editing `Filters.ini`
 ---------------------
 
