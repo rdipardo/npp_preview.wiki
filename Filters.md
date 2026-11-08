@@ -22,11 +22,13 @@ _(32-bit)_
 
 > [!Important]
 >
-> The generator program must:
+> The generator program must be usable from a command line such as the Command Prompt or PowerShell.
+> For programs not visible to the system's `%PATH%`, provide the program's complete file name in your `Command` key:
 >
-> 1. be usable from a command line such as the Command Prompt or PowerShell;
-> 2. print an HTML string to *standard output* &#x2014; your filter definition
->    should *not* redirect output to a file on disk
+> ```ini
+> ; ...
+> Command="C:\Notepad++\tools\comrak\comrak.exe" "%1"
+> ```
 
 For example, this filter will be activated by opening any file with the extension `.md`, `.mkd` or `.markdown`:
 
@@ -37,12 +39,13 @@ Command=pandoc -t html -f gfm "%1"
 ```
 
 > [!Note]
-> The above example assumes that `pandoc` is already visible to the system's `%PATH%`.
-> For programs not in the `%PATH%`, you must provide the program's complete file name in your `Command` key, for example:
+>
+> By default, the generated HTML is written to *standard output*.
+> To write to a temporary file instead, pass the `%2` placeholder to the generator's output parameter; for example:
 >
 > ```ini
 > ; ...
-> Command="C:\Notepad++\tools\comrak\comrak.exe" "%1"
+> Command=pandoc -t html -f gfm "%1" -o "%2"
 > ```
 
 ### Usage notes for *Preview HTML* [v1.4.7] and later
